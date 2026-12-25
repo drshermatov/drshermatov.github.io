@@ -157,13 +157,19 @@ footer a{text-decoration:underline}
 .vid small{display:block;font-weight:500;font-size:12px;opacity:.75;margin-top:4px}
 .more{display:inline-block;margin-top:6px;font-weight:600;color:var(--green)}
 @media(max-width:900px){.vids{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.vid{flex:0 0 62%;max-width:240px;scroll-snap-align:start}nav{display:none}}
+.contact{background:#fff;border:1px solid rgba(19,38,31,.1);border-radius:28px;padding:32px;text-align:center}
+.contact small{display:block;opacity:.65}
+.contact .num{display:block;margin:6px 0 20px;font:600 clamp(28px,7vw,52px)/1.2 Inter,sans-serif;color:var(--green);text-decoration:none;user-select:all}
+.contact .actions{justify-content:center;flex-wrap:wrap}
+button.btn{font:inherit;font-weight:600;cursor:pointer;background:transparent}
+section{scroll-margin-top:90px}
 </style>
 </head>
 <body>
 <header><div class="bar">
   <a class="logo" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C4 10 10 4 20 4c0 10-6 16-15 15Z"/><path d="M5 19 14 10"/></svg><span>dr Shermatov</span></a>
   <nav><a href="#xizmatlar">Хизматлар</a><a href="#videolar">Видеолар</a><a href="#boglanish">Боғланиш</a><a href="#filiallar">Филиаллар</a><a href="#savollar">Саволлар</a></nav>
-  <a class="btn" href="tel:+998781138486">Ёзилиш</a>
+  <a class="btn" href="#boglanish">Ёзилиш</a>
 </div></header>
 
 <main class="wrap">
@@ -173,8 +179,8 @@ footer a{text-decoration:underline}
     <h1>Ички шифокорни <em>уйғотинг!</em></h1>
     <p>Табиий усуллар ва гиёҳли воситалар билан соғломлаштирамиз. Шифокор консультацияси, массаж, физиотерапия ва ётоқли даволаниш бир жойда.</p>
     <div class="actions">
-      <a class="btn" href="tel:+998781138486">Консультацияга ёзилиш <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      <a class="btn ghost" href="tel:+998781138486">Биз билан боғланинг</a>
+      <a class="btn" href="#boglanish">Консультацияга ёзилиш <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <a class="btn ghost" href="#boglanish">Биз билан боғланинг</a>
     </div>
   </div>
   <div class="portrait">
@@ -197,7 +203,7 @@ footer a{text-decoration:underline}
   <div class="bento">
     <div class="tile main rv"><svg class="deco" style="width:250px;height:250px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C4 10 10 4 20 4c0 10-6 16-15 15Z"/><path d="M5 19 14 10"/></svg><span class="chip" style="align-self:start;background:transparent;color:#fff;border-color:rgba(255,255,255,.25)"><i></i>Асосий хизмат</span>
       <div><h3>Шифокор консультацияси ва шахсий муолажа режаси</h3><p>Консультацияга ёзиласиз, шифокор сизни кўради ва сизга мос режа тузади. Консультация онлайн ҳам, офлайн ҳам — сиз хоҳлаган усулда бўлади.</p><p class="month">Бир ой давомида ҳамиша шифокор назоратида бўласиз ва натижага эришамиз.</p></div>
-      <a class="btn" href="tel:+998781138486">Ёзилиш <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      <a class="btn" href="#boglanish">Ёзилиш <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
     <div class="tile rv sage"><figure><img src="img/massaj.jpg" alt="Массаж" loading="lazy"></figure><h3>Массаж</h3><p>Шифокор режаси асосида массаж сеанслари.</p></div>
     <div class="tile rv "><figure><img src="img/fizio.jpg" alt="Физиотерапия" loading="lazy"></figure><h3>Физиотерапия</h3><p>Электрофорез, парафин ва лазер муолажалари.</p></div>
     <div class="tile rv "><figure><img src="img/hijoma.jpg" alt="Ҳижома ва игна терапияси" loading="lazy"></figure><h3>Ҳижома ва игна терапияси</h3><p>Шифокор тавсиясига кўра ўтказилади.</p></div>
@@ -208,20 +214,30 @@ footer a{text-decoration:underline}
 </section>
 
 <section id="videolar">
-  <div class="head rv"><h2>Шифокор <em>видеолари</em></h2><p>Видеони босинг, YouTube ёки Instagram'да очилади.</p></div>
+  <div class="head rv"><h2>Шифокор <em>видеолари</em></h2><p>Янги ва кўп кўрилган видеолар. Босинг, YouTube'да очилади.</p></div>
   <div class="vids rv">
-    <a class="vid" href="https://www.instagram.com/reel/DShGdrdjD8k/" target="_blank" rel="noopener"><img src="img/v-ovqat.jpg" alt="Тўғри овқатланиш ҳақида видео" loading="lazy"><i></i><b>Тўғри овқатланиш<small>Instagram</small></b></a>
-    <a class="vid" href="https://www.youtube.com/shorts/MxxFAx9ifZM" target="_blank" rel="noopener"><img src="img/v-zarda.jpg" alt="Зарда бўлиш ҳақида видео" loading="lazy"><i></i><b>Зарда бўлиш<small>YouTube</small></b></a>
-    <a class="vid" href="https://www.youtube.com/shorts/61lhjM8QOiI" target="_blank" rel="noopener"><img src="img/v-shamollash.jpg" alt="Тез-тез шамоллаш ҳақида видео" loading="lazy"><i></i><b>Тез-тез шамоллаш<small>YouTube</small></b></a>
-    <a class="vid" href="https://www.youtube.com/shorts/J-UDPYlVvEU" target="_blank" rel="noopener"><img src="img/v-qorin.jpg" alt="Қорин шиши ҳақида видео" loading="lazy"><i></i><b>Қорин шиши<small>YouTube</small></b></a>
-    <a class="vid" href="https://www.youtube.com/shorts/t0mgBhTW548" target="_blank" rel="noopener"><img src="img/v-charchoq.jpg" alt="Доимий чарчоқ ҳақида видео" loading="lazy"><i></i><b>Доимий чарчоқ<small>YouTube</small></b></a>
+    <a class="vid" href="https://www.youtube.com/shorts/PciQQ8Ic_fY" target="_blank" rel="noopener"><img src="img/n1.jpg" alt="Шифокор видеоси, Ноябрь 2026" loading="lazy"><i></i><b>76 000+ кўриш<small>Ноябрь 2026 · YouTube</small></b></a>
+    <a class="vid" href="https://www.youtube.com/shorts/mnhxNHhtJR4" target="_blank" rel="noopener"><img src="img/n2.jpg" alt="Шифокор видеоси, Ноябрь 2026" loading="lazy"><i></i><b>30 000+ кўриш<small>Ноябрь 2026 · YouTube</small></b></a>
+    <a class="vid" href="https://www.youtube.com/shorts/h7hI5Vwj3yI" target="_blank" rel="noopener"><img src="img/n3.jpg" alt="Шифокор видеоси, Октябрь 2026" loading="lazy"><i></i><b>35 000+ кўриш<small>Октябрь 2026 · YouTube</small></b></a>
+    <a class="vid" href="https://www.youtube.com/shorts/jyzS1d0gjMA" target="_blank" rel="noopener"><img src="img/n4.jpg" alt="Шифокор видеоси, Декабрь 2025" loading="lazy"><i></i><b>100 000+ кўриш<small>Декабрь 2025 · YouTube</small></b></a>
+    <a class="vid" href="https://www.youtube.com/shorts/RKEDDqM9_so" target="_blank" rel="noopener"><img src="img/n5.jpg" alt="Шифокор видеоси, Декабрь 2025" loading="lazy"><i></i><b>71 000+ кўриш<small>Декабрь 2025 · YouTube</small></b></a>
   </div>
-  <div class="actions rv" style="margin-top:22px"><a class="btn" href="tel:+998781138486">Биз билан боғланинг</a><a class="btn ghost" href="https://www.youtube.com/@dr_shermatovv" target="_blank" rel="noopener">Барча YouTube видеолар</a><a class="btn ghost" href="https://www.instagram.com/dr_shermatovv/" target="_blank" rel="noopener">Instagram саҳифамиз</a></div>
+  <div class="actions rv" style="margin-top:22px"><a class="btn" href="#boglanish">Биз билан боғланинг</a><a class="btn ghost" href="https://www.youtube.com/@dr_shermatovv" target="_blank" rel="noopener">Барча YouTube видеолар</a><a class="btn ghost" href="https://www.instagram.com/dr_shermatovv/" target="_blank" rel="noopener">Instagram саҳифамиз</a></div>
 </section>
 
 <section id="boglanish">
   <div class="head rv"><h2>Биз билан <em>боғланинг</em></h2><p>Хизмат нархлари ўзгариб туриши мумкин. Амалдаги нархни телефон орқали билиб оласиз.</p></div>
-  <div class="actions rv"><a class="btn" href="tel:+998781138486">+998 78 113 84 86</a></div>
+  <div class="contact rv">
+    <small>Қўнғироқ қилинг</small>
+    <a class="num" href="tel:+998781138486">+998 78 113 84 86</a>
+    <div class="actions">
+      <a class="btn" href="tel:+998781138486">Қўнғироқ қилиш</a>
+      <button class="btn ghost" type="button" id="copy">Рақамни нусхалаш</button>
+      <a class="btn ghost" href="https://t.me/DoctorShermatov_B_H" target="_blank" rel="noopener">Telegram</a>
+      <a class="btn ghost" href="https://www.instagram.com/dr_shermatovv/" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn ghost" href="#filiallar">Филиаллар</a>
+    </div>
+  </div>
 </section>
 
 <section>
@@ -286,6 +302,13 @@ if('IntersectionObserver' in window){
   const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:.08});
   document.querySelectorAll('.rv').forEach(e=>o.observe(e));
 }
+</script>
+<script>
+document.getElementById('copy').addEventListener('click',function(){
+  var b=this,n='+998781138486';
+  function done(t){b.textContent=t}
+  navigator.clipboard?navigator.clipboard.writeText(n).then(function(){done('Нусхаланди ✓')},function(){done(n)}):done(n);
+});
 </script>
 </body>
 </html>
