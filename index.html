@@ -146,12 +146,23 @@ footer a{text-decoration:underline}
 @media(max-width:560px){.social{bottom:82px;right:14px}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important}}
 .depends{margin-top:22px;padding:22px;border-radius:var(--r);background:var(--sage);text-align:center;font-weight:600;color:var(--green)}
+.vids{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.vid{position:relative;display:block;aspect-ratio:9/15;border-radius:22px;overflow:hidden;background:var(--green);transition:transform .3s,box-shadow .3s}
+.vid:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(19,38,31,.22)}
+.vid img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.vid:hover img{transform:scale(1.06)}
+.vid i{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;background:rgba(255,253,249,.92)}
+.vid i::after{content:"";position:absolute;left:16px;top:13px;border-left:12px solid var(--green);border-block:7px solid transparent}
+.vid b{position:absolute;left:0;right:0;bottom:0;padding:44px 14px 14px;color:#fff;font-size:15px;line-height:1.3;background:linear-gradient(transparent,rgba(10,30,23,.92))}
+.vid small{display:block;font-weight:500;font-size:12px;opacity:.75;margin-top:4px}
+.more{display:inline-block;margin-top:6px;font-weight:600;color:var(--green)}
+@media(max-width:900px){.vids{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.vid{flex:0 0 62%;max-width:240px;scroll-snap-align:start}nav{display:none}}
 </style>
 </head>
 <body>
 <header><div class="bar">
   <a class="logo" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C4 10 10 4 20 4c0 10-6 16-15 15Z"/><path d="M5 19 14 10"/></svg><span>dr Shermatov</span></a>
-  <nav><a href="#xizmatlar">Хизматлар</a><a href="#boglanish">Боғланиш</a><a href="#filiallar">Филиаллар</a><a href="#savollar">Саволлар</a></nav>
+  <nav><a href="#xizmatlar">Хизматлар</a><a href="#videolar">Видеолар</a><a href="#boglanish">Боғланиш</a><a href="#filiallar">Филиаллар</a><a href="#savollar">Саволлар</a></nav>
   <a class="btn" href="tel:+998781138486">Ёзилиш</a>
 </div></header>
 
@@ -196,6 +207,18 @@ footer a{text-decoration:underline}
   <p class="depends rv">Даволаш натижаси ҳар бир беморнинг ҳолатига боғлиқ.</p>
 </section>
 
+<section id="videolar">
+  <div class="head rv"><h2>Шифокор <em>видеолари</em></h2><p>Видеони босинг, YouTube ёки Instagram'да очилади.</p></div>
+  <div class="vids rv">
+    <a class="vid" href="https://www.youtube.com/shorts/MTx9UFxpEDU" target="_blank" rel="noopener"><img src="img/v-bosim.jpg" alt="Қон босими ҳақида видео" loading="lazy"><i></i><b>Қон босими<small>YouTube</small></b></a>
+    <a class="vid" href="https://www.youtube.com/shorts/t0mgBhTW548" target="_blank" rel="noopener"><img src="img/v-charchoq.jpg" alt="Доимий чарчоқ ҳақида видео" loading="lazy"><i></i><b>Доимий чарчоқ<small>YouTube</small></b></a>
+    <a class="vid" href="https://www.youtube.com/shorts/MxxFAx9ifZM" target="_blank" rel="noopener"><img src="img/v-zarda.jpg" alt="Зарда бўлиш ҳақида видео" loading="lazy"><i></i><b>Зарда бўлиш<small>YouTube</small></b></a>
+    <a class="vid" href="https://www.youtube.com/shorts/J-UDPYlVvEU" target="_blank" rel="noopener"><img src="img/v-qorin.jpg" alt="Қорин шиши ҳақида видео" loading="lazy"><i></i><b>Қорин шиши<small>YouTube</small></b></a>
+    <a class="vid" href="https://www.instagram.com/reel/DShGdrdjD8k/" target="_blank" rel="noopener"><img src="img/v-ovqat.jpg" alt="Тўғри овқатланиш ҳақида видео" loading="lazy"><i></i><b>Тўғри овқатланиш<small>Instagram</small></b></a>
+  </div>
+  <div class="actions rv" style="margin-top:22px"><a class="btn ghost" href="https://www.youtube.com/@dr_shermatovv">Барча YouTube видеолар</a><a class="btn ghost" href="https://www.instagram.com/dr_shermatovv/">Instagram саҳифамиз</a></div>
+</section>
+
 <section id="boglanish">
   <div class="head rv"><h2>Биз билан <em>боғланинг</em></h2><p>Хизмат нархлари ўзгариб туриши мумкин. Амалдаги нархни телефон орқали билиб оласиз.</p></div>
   <div class="actions rv"><a class="btn" href="tel:+998781138486">+998 78 113 84 86</a></div>
@@ -221,8 +244,8 @@ footer a{text-decoration:underline}
     <details><summary>Қандай ёзиламан?</summary><p><a href="tel:+998781138486">+998 78 113 84 86</a> рақамига қўнғироқ қилинг, яқин филиалга ёзиб қўямиз.</p></details>
     <details><summary>Ётиб даволанса бўладими?</summary><p>Ҳа, ётоқ ўринларимиз бор. Муддатини шифокор белгилайди. Оғир ва реанимация ҳолатидаги беморлар қабул қилинмайди.</p></details>
     <details><summary>Қандай тўлайман?</summary><p>Нақд, карта ёки Click орқали.</p></details>
-    <details><summary>Бўғим оғриқлари безовта қилса-чи?</summary><p>Шифокор кўригида оғриқ сабаби аниқланади ва сизга мос муолажа режаси тузилади. Ёзилиш: <a href="tel:+998781138486">+998 78 113 84 86</a></p></details>
-    <details><summary>Ўт яхши ишламаса нима қилиш керак?</summary><p>Ўзингизча даволанманг: шифокор кўради, керак бўлса текширув тайинлайди ва режа тузади. Ўнг қовурға остида кучли оғриқ ёки сарғайиш бўлса, дарҳол 103 га қўнғироқ қилинг. Ёзилиш: <a href="tel:+998781138486">+998 78 113 84 86</a></p></details>
+    <details><summary>Бўғим оғриқлари безовта қилса-чи?</summary><p>Шифокор кўригида оғриқ сабаби аниқланади ва сизга мос муолажа режаси тузилади. Ёзилиш: <a href="tel:+998781138486">+998 78 113 84 86</a><br><a class="more" href="https://www.youtube.com/watch?v=GoL_8Q_voYE" target="_blank" rel="noopener">▶ Шу мавзуда видео</a></p></details>
+    <details><summary>Ўт яхши ишламаса нима қилиш керак?</summary><p>Ўзингизча даволанманг: шифокор кўради, керак бўлса текширув тайинлайди ва режа тузади. Ўнг қовурға остида кучли оғриқ ёки сарғайиш бўлса, дарҳол 103 га қўнғироқ қилинг. Ёзилиш: <a href="tel:+998781138486">+998 78 113 84 86</a><br><a class="more" href="https://www.youtube.com/watch?v=HmJyVO2a30U" target="_blank" rel="noopener">▶ Шу мавзуда видео</a></p></details>
     <details><summary>Оғиз аччиқ бўлса-чи?</summary><p>Бунинг сабаби ҳар хил бўлиши мумкин. Шифокор кўригидан кейин аниқ тавсия берилади. Ёзилиш: <a href="tel:+998781138486">+998 78 113 84 86</a></p></details>
   </div>
 </section>
