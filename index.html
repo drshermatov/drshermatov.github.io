@@ -66,14 +66,6 @@ h2{font-size:clamp(38px,5vw,60px);line-height:1.05}
 .main .btn{background:#fff;color:var(--green);align-self:start}
 .main>.deco{position:absolute;right:-50px;top:-40px;width:250px;height:250px;opacity:.1}
 .sage{background:var(--sage)}.sand{background:var(--sand)}
-.price{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:14px}
-.price .tile b{display:block;font:500 50px/1.1 Lora,Georgia,serif;font-variant-numeric:lining-nums;margin-top:26px;color:var(--green)}
-.price .tile span{font-size:13px;color:var(--muted)}
-.price .tile h3{margin:0;font-size:15px}
-.list{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:8px 30px}
-.list div{display:flex;justify-content:space-between;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
-.list div:last-child{border:0}
-.list b{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .note{font-size:13px;color:var(--muted);margin-top:14px;text-align:center}
 ol{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);counter-reset:s}
 ol li{counter-increment:s;border-top:1px solid var(--line);padding:22px 16px 0 0;font-weight:600;line-height:1.4}
@@ -115,7 +107,7 @@ footer a{text-decoration:underline}
  .head{display:block}.head p{margin-top:10px}
  .bento{grid-template-columns:1fr 1fr}
  .main{grid-column:span 2;grid-row:auto;padding:30px}
- .price,.cities,.faq{grid-template-columns:1fr}
+ .cities,.faq{grid-template-columns:1fr}
  ol{grid-template-columns:1fr}
  ol li{display:flex;align-items:center;gap:18px;padding:12px 0}
  ol li::before{margin:0}
@@ -123,8 +115,6 @@ footer a{text-decoration:underline}
 @media(max-width:560px){
  .bento{grid-template-columns:1fr}.main{grid-column:auto}
  .tile h3{margin-top:22px}
- .list{padding:6px 20px}
- .list div{display:block;padding:14px 0}.list b{display:block;text-align:left;white-space:normal}
  body{padding-bottom:84px}
  .call{display:flex;justify-content:center;position:fixed;left:14px;right:14px;bottom:12px;z-index:9;box-shadow:0 12px 30px rgba(0,0,0,.25)}
 }
@@ -134,7 +124,7 @@ footer a{text-decoration:underline}
 <body>
 <header><div class="bar">
   <a class="logo" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C4 10 10 4 20 4c0 10-6 16-15 15Z"/><path d="M5 19 14 10"/></svg><span>dr Shermatov</span></a>
-  <nav><a href="#xizmatlar">Хизматлар</a><a href="#narxlar">Нархлар</a><a href="#filiallar">Филиаллар</a><a href="#savollar">Саволлар</a></nav>
+  <nav><a href="#xizmatlar">Хизматлар</a><a href="#boglanish">Боғланиш</a><a href="#filiallar">Филиаллар</a><a href="#savollar">Саволлар</a></nav>
   <a class="btn" href="tel:+998781138486">Ёзилиш</a>
 </div></header>
 
@@ -146,7 +136,7 @@ footer a{text-decoration:underline}
     <p>Табиий усуллар ва гиёҳли воситалар билан соғломлаштирамиз. Шифокор консультацияси, массаж, физиотерапия ва ётоқли даволаниш бир жойда.</p>
     <div class="actions">
       <a class="btn" href="tel:+998781138486">Консультацияга ёзилиш <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      <a class="btn ghost" href="#narxlar">Нархларни кўриш</a>
+      <a class="btn ghost" href="#boglanish">Биз билан боғланинг</a>
     </div>
   </div>
   <div class="portrait">
@@ -157,9 +147,9 @@ footer a{text-decoration:underline}
 
 <div class="stats rv">
   <div><strong>15+</strong><span>йиллик тажриба</span></div>
-  <div><strong>1000+</strong><span>натижа</span></div>
+  <div><strong>3000+</strong><span>натижа</span></div>
   <div><strong>6</strong><span>филиал</span></div>
-  <div><strong>122 000+</strong><span>Instagram обуначиси</span></div>
+  <div><strong>200 000+</strong><span>обуначи</span></div>
 </div>
 
 <section id="xizmatlar">
@@ -175,19 +165,9 @@ footer a{text-decoration:underline}
   </div>
 </section>
 
-<section id="narxlar">
-  <div class="head rv"><h2>Очиқ <em>нархлар</em></h2><p>Тўлов: нақд, карта ёки Click орқали.</p></div>
-  <div class="price">
-    <div class="tile rv"><h3>Консультация</h3><b>200 000</b><span>сўм</span></div>
-    <div class="tile sage rv"><h3>Консультация, Фарғона</h3><b>100 000</b><span>сўм</span></div>
-    <div class="tile rv"><h3>Онлайн консультация</h3><b>200 000</b><span>сўм</span></div>
-  </div>
-  <div class="list rv">
-    <div><span>Массаж, 1 сеанс</span><b>150 000–250 000 сўм</b></div>
-    <div><span>Ётоқли даволаниш, 1 кун</span><b>350 000 сўм</b></div>
-    <div><span>Ҳижома, электрофорез, парафин, лазер, игна терапияси</span><b>Телефон орқали</b></div>
-    <div><span>Малҳам ва гиёҳли воситалар</span><b>Тавсияга қараб</b></div>
-  </div>
+<section id="boglanish">
+  <div class="head rv"><h2>Биз билан <em>боғланинг</em></h2><p>Хизмат нархлари ўзгариб туриши мумкин. Амалдаги нархни телефон орқали билиб оласиз.</p></div>
+  <div class="actions rv"><a class="btn" href="tel:+998781138486">+998 78 113 84 86</a></div>
 </section>
 
 <section>
