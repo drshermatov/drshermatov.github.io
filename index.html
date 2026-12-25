@@ -8,284 +8,237 @@
 <meta property="og:title" content="dr Shermatov клиникаси">
 <meta property="og:description" content="Ички шифокорни уйғотинг! Тошкент, Термиз ва Фарғонада 6 та филиал.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#12392f">
+<meta name="theme-color" content="#f6f3ec">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 <style>
-  :root{--green:#12392f;--green2:#1f5a49;--beige:#f5efe3;--white:#fff;--gold:#b8933f;--gold2:#e2c884;--text:#24302c;--muted:#5d6b65}
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--text);background:var(--white);line-height:1.65;font-size:17px}
-  a{color:var(--green2)}
-  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
-  header{background:var(--green);color:var(--white)}
-  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:16px;padding-bottom:16px}
-  .logo{font-size:22px;font-weight:600;letter-spacing:.5px}
-  .logo b{color:var(--gold2)}
-  nav{display:flex;gap:22px;align-items:center}
-  nav a{color:var(--white);text-decoration:none;font-size:15px}
-  nav a:hover{color:var(--gold2)}
-  .hero{background:var(--green);color:var(--white);padding:64px 0 80px;text-align:center}
-  .hero h1{font-size:clamp(32px,6vw,54px);line-height:1.2;font-weight:600;margin-bottom:18px}
-  .hero p{max-width:640px;margin:0 auto 30px;color:#dbe6e1;font-size:19px}
-  .btn{display:inline-block;background:var(--gold);color:#14211c;text-decoration:none;font-weight:600;padding:14px 30px;border-radius:40px;margin:6px}
-  .btn:hover{background:var(--gold2)}
-  .btn.line{background:transparent;color:var(--white);border:1px solid var(--gold2)}
-  .btn.line:hover{background:rgba(255,255,255,.08)}
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;background:var(--white);border-radius:18px;box-shadow:0 14px 40px rgba(18,57,47,.14);padding:26px;margin-top:-40px;text-align:center}
-  .stats strong{display:block;font-size:30px;color:var(--green);line-height:1.2}
-  .stats span{font-size:14px;color:var(--muted)}
-  section{padding:68px 0}
-  section.alt{background:var(--beige)}
-  h2{font-size:clamp(26px,4vw,34px);color:var(--green);font-weight:600;text-align:center;line-height:1.3}
-  h2::after{content:"";display:block;width:56px;height:3px;background:var(--gold);margin:14px auto 34px;border-radius:2px}
-  .lead{max-width:680px;margin:-12px auto 34px;text-align:center;color:var(--muted)}
-  .hero-service{background:var(--white);border:1px solid var(--gold2);border-radius:20px;padding:34px;text-align:center;max-width:760px;margin:0 auto 26px}
-  .hero-service h3{font-size:25px;color:var(--green);line-height:1.35}
-  .hero-service p{margin:10px 0 18px;color:var(--muted)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-  .card{background:var(--white);border-radius:16px;padding:24px;border:1px solid #e6dfcf}
-  .card h3{font-size:19px;color:var(--green);margin-bottom:6px;line-height:1.35}
-  .card p{color:var(--muted);font-size:15px}
-  table{width:100%;max-width:760px;margin:0 auto;border-collapse:collapse;background:var(--white);border-radius:16px;overflow:hidden;box-shadow:0 6px 24px rgba(18,57,47,.08)}
-  td{padding:14px 18px;border-bottom:1px solid #ece6d8;vertical-align:top}
-  td:last-child{text-align:right;font-weight:600;color:var(--green)}
-  tr:last-child td{border-bottom:0}
-  .note{text-align:center;color:var(--muted);font-size:14px;margin-top:18px}
-  ol.steps{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:s}
-  ol.steps li{counter-increment:s;background:var(--white);border-radius:16px;padding:22px 12px;text-align:center;font-weight:600;color:var(--green);line-height:1.4}
-  ol.steps li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:40px;height:40px;margin:0 auto 12px;border-radius:50%;background:var(--green);color:var(--gold2)}
-  .card ul{list-style:none}
-  .card li{padding:7px 0;border-bottom:1px solid #eee8da}
-  .card li:last-child{border-bottom:0}
-  details{max-width:760px;margin:0 auto 12px;background:var(--white);border:1px solid #e6dfcf;border-radius:14px;padding:16px 20px}
-  summary{cursor:pointer;font-weight:600;color:var(--green)}
-  details p{margin-top:10px;color:var(--muted)}
-  .contact{background:var(--green);color:var(--white);text-align:center}
-  .contact h2{color:var(--white)}
-  .contact .phone{display:block;font-size:clamp(28px,6vw,42px);color:var(--gold2);text-decoration:none;font-weight:600;margin-bottom:18px}
-  footer{background:#0c2a22;color:#b9c8c1;font-size:14px;padding:34px 0;text-align:center}
-  footer a{color:var(--gold2)}
-  footer p{max-width:760px;margin:0 auto 12px}
-  .call{display:none}
-  @media(max-width:760px){
-    nav{display:none}
-    header .wrap{justify-content:center}
-    .stats{grid-template-columns:repeat(2,1fr)}
-    ol.steps{grid-template-columns:1fr}
-    section{padding:52px 0}
-    td{padding:12px}
-    body{padding-bottom:76px}
-    .call{display:block;position:fixed;left:14px;right:14px;bottom:12px;background:var(--gold);color:#14211c;text-align:center;font-weight:700;padding:14px;border-radius:40px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:9}
-  }
-
-  body{font-family:Inter,"Segoe UI",system-ui,sans-serif}
-  h1,h2,h3,.logo,.stats strong,.contact .phone{font-family:Lora,Georgia,serif}
-  section[id]{scroll-margin-top:76px}
-  header{position:sticky;top:0;z-index:8;background:rgba(14,46,38,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(226,200,132,.22)}
-  .logo{display:flex;align-items:center;gap:10px}
-  .logo svg{width:30px;height:30px;color:var(--gold2)}
-  nav a.tel{border:1px solid var(--gold2);border-radius:40px;padding:8px 18px;color:var(--gold2);font-weight:600}
-  .hero{position:relative;overflow:hidden;text-align:left;padding:84px 0 124px;background:radial-gradient(900px 500px at 85% 10%,#24604d 0,transparent 65%),linear-gradient(160deg,#0e2e26,#17463a)}
-  .hero .leaf{position:absolute;right:-70px;bottom:-90px;width:460px;height:460px;color:var(--gold2);opacity:.08}
-  .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:56px;align-items:center}
-  .eyebrow{display:inline-block;color:var(--gold2);font-size:13px;font-weight:600;letter-spacing:2px;text-transform:uppercase;margin-bottom:18px}
-  .hero h1{font-size:clamp(36px,5.4vw,60px);line-height:1.12}
-  .hero h1 em{color:var(--gold2);font-weight:500}
-  .hero p{margin:0 0 30px;max-width:540px}
-  .hero .btn{margin:6px 10px 6px 0}
-  .book{background:var(--beige);color:var(--text);border-radius:24px;padding:32px;box-shadow:0 30px 70px rgba(0,0,0,.32);border-top:4px solid var(--gold)}
-  .book h3{font-size:23px;color:var(--green);line-height:1.35;margin-bottom:14px}
-  .book dl div{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #ded4bd;font-size:15px}
-  .book dd{font-weight:700;color:var(--green);white-space:nowrap}
-  .book .btn{display:block;text-align:center;margin:22px 0 0;background:var(--green);color:var(--white)}
-  .book .btn:hover{background:var(--green2)}
-  .btn{transition:transform .2s,background .2s}
-  .btn:hover{transform:translateY(-2px)}
-  .stats{position:relative;border-top:3px solid var(--gold)}
-  .stats div+div{border-left:1px solid #ece6d8}
-  .card{transition:transform .25s,box-shadow .25s}
-  .card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(18,57,47,.12)}
-  .icon{width:52px;height:52px;border-radius:14px;background:var(--beige);color:var(--green);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
-  .icon svg{width:28px;height:28px}
-  ol.steps{position:relative}
-  ol.steps li{position:relative;border:1px solid #e6dfcf}
-  summary{list-style:none;display:flex;justify-content:space-between;gap:12px}
-  summary::-webkit-details-marker{display:none}
-  summary::after{content:"+";color:var(--gold);font-size:22px;line-height:1}
-  details[open] summary::after{content:"–"}
-  .book{overflow:hidden}
-  .book .doc{display:block;width:calc(100% + 64px);max-width:none;height:auto;margin:-32px -32px 20px;border-bottom:3px solid var(--gold)}
-  .book h3{text-align:center}
-  @media(max-width:860px){
-    .hero{text-align:center;padding:52px 0 96px}
-    .hero .wrap{grid-template-columns:minmax(0,1fr);gap:36px}
-    .hero p{margin:0 auto 26px}
-    .hero .btn{margin:6px}
-    .book{text-align:left;padding:26px;max-width:400px;width:100%;margin:0 auto}
-    .book .doc{width:calc(100% + 52px);margin:-26px -26px 18px}
-  }
-  @media(max-width:760px){
-    header{position:static}
-    .stats{padding:20px 8px}
-    .stats div+div{border-left:0}
-    .stats strong{font-size:26px}
-  }
-  @media(max-width:520px){
-    #narxlar tr{display:block;padding:12px 16px;border-bottom:1px solid #ece6d8}
-    #narxlar tr:last-child{border-bottom:0}
-    #narxlar td{display:block;border:0;padding:0;text-align:left}
-    #narxlar td:last-child{text-align:left;font-size:19px}
-  }
-  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.card{transition:none}}
+:root{--bg:#f6f3ec;--paper:#fffdf9;--ink:#13261f;--green:#153d31;--sage:#dfe7dc;--sand:#ece4d3;--gold:#b59146;--muted:#5f6d66;--line:rgba(19,38,31,.11);--r:28px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+svg{width:22px;height:22px;flex:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+main{overflow-x:clip}
+h1,h2,.serif{font-family:Lora,Georgia,serif;font-weight:500;letter-spacing:-.01em}
+em{font-style:italic;color:var(--gold)}
+header{position:sticky;top:12px;z-index:9;padding:0 14px}
+.bar{max-width:1100px;margin:12px auto 0;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:9px 10px 9px 20px;border-radius:99px;background:rgba(255,253,249,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);box-shadow:0 8px 30px rgba(19,38,31,.07)}
+.logo{display:flex;align-items:center;gap:8px;font-weight:700;font-size:18px;white-space:nowrap}
+.logo svg{color:var(--gold)}
+nav{display:flex;gap:28px;font-size:14px;font-weight:500}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:#fff;border-radius:99px;padding:15px 26px;font-weight:600;font-size:15px;transition:transform .2s,box-shadow .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(21,61,49,.25)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.bar .btn{padding:10px 20px;font-size:14px}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:60px;align-items:center;padding-top:76px;padding-bottom:56px}
+.chip{display:inline-flex;align-items:center;gap:9px;background:var(--paper);border:1px solid var(--line);border-radius:99px;padding:7px 16px;font-size:13px;font-weight:600;color:var(--muted)}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--gold)}
+h1{font-size:clamp(40px,6.2vw,78px);line-height:1.08;margin:24px 0}
+h1 em{display:block}
+.hero p{font-size:18px;color:var(--muted);max-width:500px;margin-bottom:34px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.portrait{position:relative;width:100%;max-width:400px;justify-self:end}
+.portrait::before{content:"";position:absolute;inset:-60px;background:radial-gradient(closest-side,rgba(143,170,140,.35),transparent);z-index:-1}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px var(--r) var(--r);background:#d3d5dd}
+.float{position:absolute;left:-34px;bottom:30px;background:rgba(255,253,249,.88);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:20px;padding:14px 20px;box-shadow:0 18px 40px rgba(19,38,31,.14)}
+.float strong{display:block;font-size:24px;line-height:1.2;color:var(--green)}
+.float span{font-size:12px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:28px 10px;text-align:center}
+.stats strong{display:block;font:500 46px/1.1 Lora,Georgia,serif;font-variant-numeric:lining-nums;color:var(--green);white-space:nowrap}
+.stats span{font-size:13px;color:var(--muted)}
+section{padding-top:104px;scroll-margin-top:30px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}
+h2{font-size:clamp(38px,5vw,60px);line-height:1.05}
+.head p{color:var(--muted);max-width:360px}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tile{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:transform .25s,box-shadow .25s}
+.tile:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(19,38,31,.09)}
+.tile h3{font-size:18px;line-height:1.35;margin:40px 0 8px}
+.tile p{font-size:14px;color:var(--muted)}
+.tile>svg{width:30px;height:30px;color:var(--gold)}
+.main{grid-column:span 2;grid-row:span 2;background:var(--green);color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:30px;padding:40px;position:relative;overflow:hidden}
+.main h3{font:500 clamp(30px,3.6vw,44px)/1.1 Lora,Georgia,serif;margin:0 0 14px}
+.main p{color:#cbdbd2;font-size:16px}
+.main .btn{background:#fff;color:var(--green);align-self:start}
+.main>.deco{position:absolute;right:-50px;top:-40px;width:250px;height:250px;opacity:.1}
+.sage{background:var(--sage)}.sand{background:var(--sand)}
+.price{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:14px}
+.price .tile b{display:block;font:500 50px/1.1 Lora,Georgia,serif;font-variant-numeric:lining-nums;margin-top:26px;color:var(--green)}
+.price .tile span{font-size:13px;color:var(--muted)}
+.price .tile h3{margin:0;font-size:15px}
+.list{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:8px 30px}
+.list div{display:flex;justify-content:space-between;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.list div:last-child{border:0}
+.list b{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--muted);margin-top:14px;text-align:center}
+ol{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);counter-reset:s}
+ol li{counter-increment:s;border-top:1px solid var(--line);padding:22px 16px 0 0;font-weight:600;line-height:1.4}
+ol li::before{content:"0" counter(s);display:block;font:italic 500 40px/1.3 Lora,Georgia,serif;color:var(--gold);margin-bottom:10px}
+.cities{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cities .tile h3{font:500 34px Lora,Georgia,serif;margin:0 0 14px}
+.cities ul{list-style:none}
+.cities li{padding:11px 0;border-top:1px solid var(--line);font-size:15px}
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}
+details{border-top:1px solid var(--line);padding:22px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-weight:600;font-size:18px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:26px;font-weight:400;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:10px}
+.cta{margin-top:110px;background:var(--green);color:#fff;border-radius:40px;text-align:center;padding:76px 22px}
+.cta h2{margin-bottom:14px}
+.cta .phone{display:block;font-size:clamp(28px,5vw,48px);font-weight:600;margin-bottom:30px}
+.cta .actions{justify-content:center}
+.cta .btn{background:#fff;color:var(--green)}
+.cta .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.3)}
+footer.wrap{font-size:13px;color:var(--muted);text-align:center;padding-top:40px;padding-bottom:44px}
+footer p{max-width:720px;margin:0 auto 10px}
+footer a{text-decoration:underline}
+.call{display:none}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+@media(max-width:900px){
+ nav{display:none}
+ .hero{grid-template-columns:minmax(0,1fr);gap:44px;padding-top:44px;text-align:center}
+ .hero p{margin-inline:auto}
+ .actions{justify-content:center}
+ .portrait{justify-self:center;max-width:320px}
+ .float{left:-6px;bottom:18px;text-align:left}
+ .stats{grid-template-columns:1fr 1fr}
+ .stats strong{font-size:38px}
+ section{padding-top:76px}
+ .head{display:block}.head p{margin-top:10px}
+ .bento{grid-template-columns:1fr 1fr}
+ .main{grid-column:span 2;grid-row:auto;padding:30px}
+ .price,.cities,.faq{grid-template-columns:1fr}
+ ol{grid-template-columns:1fr}
+ ol li{display:flex;align-items:center;gap:18px;padding:12px 0}
+ ol li::before{margin:0}
+}
+@media(max-width:560px){
+ .bento{grid-template-columns:1fr}.main{grid-column:auto}
+ .tile h3{margin-top:22px}
+ .list{padding:6px 20px}
+ .list div{display:block;padding:14px 0}.list b{display:block;text-align:left;white-space:normal}
+ body{padding-bottom:84px}
+ .call{display:flex;justify-content:center;position:fixed;left:14px;right:14px;bottom:12px;z-index:9;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.btn,.tile{transition:none}}
 </style>
 </head>
 <body>
+<header><div class="bar">
+  <a class="logo" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C4 10 10 4 20 4c0 10-6 16-15 15Z"/><path d="M5 19 14 10"/></svg><span>dr Shermatov</span></a>
+  <nav><a href="#xizmatlar">Хизматлар</a><a href="#narxlar">Нархлар</a><a href="#filiallar">Филиаллар</a><a href="#savollar">Саволлар</a></nav>
+  <a class="btn" href="tel:+998781138486">Ёзилиш</a>
+</div></header>
 
-<header>
-  <div class="wrap">
-    <div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C4 10 10 4 20 4c0 10-6 16-15 15Z"/><path d="M5 19 14 10"/></svg><span>dr <b>Shermatov</b></span></div>
-    <nav>
-      <a href="#xizmatlar">Хизматлар</a>
-      <a href="#narxlar">Нархлар</a>
-      <a href="#filiallar">Филиаллар</a>
-      <a href="#savollar">Саволлар</a>
-      <a class="tel" href="tel:+998781138486">+998 78 113 84 86</a>
-    </nav>
-  </div>
-</header>
-
-<main>
+<main class="wrap">
 <div class="hero">
-  <svg class="leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C4 10 10 4 20 4c0 10-6 16-15 15Z"/><path d="M5 19 14 10"/></svg>
-  <div class="wrap">
-    <div>
-      <span class="eyebrow">Тошкент · Термиз · Фарғона</span>
-      <h1>Ички шифокорни <em>уйғотинг!</em></h1>
-      <p>Табиий усуллар ва гиёҳли воситалар билан соғломлаштирамиз. Шифокор консультацияси, массаж, физиотерапия ва ётоқли даволаниш бир жойда.</p>
-      <a class="btn" href="tel:+998781138486">Консультацияга ёзилиш</a>
-      <a class="btn line" href="#xizmatlar">Хизматлар билан танишиш</a>
+  <div>
+    <span class="chip"><i></i>Тошкент · Термиз · Фарғона</span>
+    <h1>Ички шифокорни <em>уйғотинг!</em></h1>
+    <p>Табиий усуллар ва гиёҳли воситалар билан соғломлаштирамиз. Шифокор консультацияси, массаж, физиотерапия ва ётоқли даволаниш бир жойда.</p>
+    <div class="actions">
+      <a class="btn" href="tel:+998781138486">Консультацияга ёзилиш <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <a class="btn ghost" href="#narxlar">Нархларни кўриш</a>
     </div>
-    <aside class="book">
-      <img class="doc" src="img/doktor.jpg" width="320" height="320" alt="dr Shermatov">
-      <h3>Йўлингиз консультациядан бошланади</h3>
-      <dl>
-        <div><dt>Консультация</dt><dd>200 000 сўм</dd></div>
-        <div><dt>Фарғонада</dt><dd>100 000 сўм</dd></div>
-        <div><dt>Онлайн</dt><dd>200 000 сўм</dd></div>
-      </dl>
-      <a class="btn" href="tel:+998781138486">📞 +998 78 113 84 86</a>
-    </aside>
+  </div>
+  <div class="portrait">
+    <img src="img/doktor.jpg" width="320" height="320" alt="dr Shermatov">
+    <div class="float"><strong>15+ йил</strong><span>тажриба</span></div>
   </div>
 </div>
 
-<div class="wrap">
-  <div class="stats">
-    <div><strong>15+</strong><span>йиллик тажриба</span></div>
-    <div><strong>1000+</strong><span>натижа</span></div>
-    <div><strong>6</strong><span>филиал</span></div>
-    <div><strong>122 000+</strong><span>Instagram обуначиси</span></div>
-  </div>
+<div class="stats rv">
+  <div><strong>15+</strong><span>йиллик тажриба</span></div>
+  <div><strong>1000+</strong><span>натижа</span></div>
+  <div><strong>6</strong><span>филиал</span></div>
+  <div><strong>122 000+</strong><span>Instagram обуначиси</span></div>
 </div>
 
 <section id="xizmatlar">
-  <div class="wrap">
-    <h2>Хизматларимиз</h2>
-    <div class="hero-service">
-      <h3>Шифокор консультацияси ва шахсий муолажа режаси</h3>
-      <p>Йўлингиз шундан бошланади: шифокор сизни кўради ва сизга мос режа тузади.</p>
-      <a class="btn" href="tel:+998781138486">Ёзилиш</a>
-    </div>
-    <div class="grid">
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11V6a1.5 1.5 0 0 1 3 0v4-6a1.5 1.5 0 0 1 3 0v6-5a1.5 1.5 0 0 1 3 0v7-3a1.5 1.5 0 0 1 3 0v6c0 4-3 6-7 6-3 0-4-1-6-4l-2-4c1-2 3-1 4 1"/></svg></div><h3>Массаж</h3><p>Шифокор режаси асосида массаж сеанслари.</p></div>
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 5 14h6l-1 8 8-12h-6Z"/></svg></div><h3>Физиотерапия</h3><p>Электрофорез, парафин ва лазер муолажалари.</p></div>
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C4 10 10 4 20 4c0 10-6 16-15 15Z"/><path d="M5 19 14 10"/></svg></div><h3>Ҳижома ва игна терапияси</h3><p>Шифокор тавсиясига кўра ўтказилади.</p></div>
-      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19V6M3 15h18v4M21 15v-2a4 4 0 0 0-4-4h-6v6"/><circle cx="7" cy="11" r="2"/></svg></div><h3>Ётоқли даволаниш</h3><p>Ётоқ ўринларимиз бор. Муддатини шифокор белгилайди.</p></div>
-    </div>
+  <div class="head rv"><h2>Даволаниш <em>йўлингиз</em></h2><p>Ҳаммаси шифокор кўригидан бошланади.</p></div>
+  <div class="bento">
+    <div class="tile main rv"><svg class="deco" style="width:250px;height:250px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C4 10 10 4 20 4c0 10-6 16-15 15Z"/><path d="M5 19 14 10"/></svg><span class="chip" style="align-self:start;background:transparent;color:#fff;border-color:rgba(255,255,255,.25)"><i></i>Асосий хизмат</span>
+      <div><h3>Шифокор консультацияси ва шахсий муолажа режаси</h3><p>Шифокор сизни кўради ва сизга мос режа тузади.</p></div>
+      <a class="btn" href="tel:+998781138486">Ёзилиш <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <div class="tile rv sage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11V6a1.5 1.5 0 0 1 3 0v4-6a1.5 1.5 0 0 1 3 0v6-5a1.5 1.5 0 0 1 3 0v7-3a1.5 1.5 0 0 1 3 0v6c0 4-3 6-7 6-3 0-4-1-6-4l-2-4c1-2 3-1 4 1"/></svg><h3>Массаж</h3><p>Шифокор режаси асосида массаж сеанслари.</p></div>
+    <div class="tile rv "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 5 14h6l-1 8 8-12h-6Z"/></svg><h3>Физиотерапия</h3><p>Электрофорез, парафин ва лазер муолажалари.</p></div>
+    <div class="tile rv "><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11Z"/></svg><h3>Ҳижома ва игна терапияси</h3><p>Шифокор тавсиясига кўра ўтказилади.</p></div>
+    <div class="tile rv sand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19V6M3 15h18v4M21 15v-2a4 4 0 0 0-4-4h-6v6"/><circle cx="7" cy="11" r="2"/></svg><h3>Ётоқли даволаниш</h3><p>Ётоқ ўринларимиз бор. Муддатини шифокор белгилайди.</p></div>
   </div>
 </section>
 
-<section class="alt" id="narxlar">
-  <div class="wrap">
-    <h2>Нархлар</h2>
-    <table>
-      <tr><td>Консультация</td><td>200 000 сўм</td></tr>
-      <tr><td>Консультация (Фарғона)</td><td>100 000 сўм</td></tr>
-      <tr><td>Онлайн консультация</td><td>200 000 сўм</td></tr>
-      <tr><td>Массаж, 1 сеанс</td><td>150 000–250 000 сўм</td></tr>
-      <tr><td>Ётоқли даволаниш, 1 кун</td><td>350 000 сўм</td></tr>
-      <tr><td>Ҳижома, электрофорез, парафин, лазер, игна терапияси</td><td>Телефон орқали</td></tr>
-      <tr><td>Малҳам ва гиёҳли воситалар</td><td>Тавсияга қараб</td></tr>
-    </table>
-    <p class="note">Тўлов: нақд, карта ёки Click орқали.</p>
+<section id="narxlar">
+  <div class="head rv"><h2>Очиқ <em>нархлар</em></h2><p>Тўлов: нақд, карта ёки Click орқали.</p></div>
+  <div class="price">
+    <div class="tile rv"><h3>Консультация</h3><b>200 000</b><span>сўм</span></div>
+    <div class="tile sage rv"><h3>Консультация, Фарғона</h3><b>100 000</b><span>сўм</span></div>
+    <div class="tile rv"><h3>Онлайн консультация</h3><b>200 000</b><span>сўм</span></div>
+  </div>
+  <div class="list rv">
+    <div><span>Массаж, 1 сеанс</span><b>150 000–250 000 сўм</b></div>
+    <div><span>Ётоқли даволаниш, 1 кун</span><b>350 000 сўм</b></div>
+    <div><span>Ҳижома, электрофорез, парафин, лазер, игна терапияси</span><b>Телефон орқали</b></div>
+    <div><span>Малҳам ва гиёҳли воситалар</span><b>Тавсияга қараб</b></div>
   </div>
 </section>
 
 <section>
-  <div class="wrap">
-    <h2>Иш қадамлари</h2>
-    <ol class="steps">
-      <li>Қўнғироқ ёки ёзилиш</li>
-      <li>Консультация</li>
-      <li>Шахсий режа</li>
-      <li>Муолажалар</li>
-      <li>Натижа назорати</li>
-    </ol>
+  <div class="head rv"><h2>Беш <em>қадам</em></h2></div>
+  <ol class="rv"><li>Қўнғироқ ёки ёзилиш</li><li>Консультация</li><li>Шахсий режа</li><li>Муолажалар</li><li>Натижа назорати</li></ol>
+</section>
+
+<section id="filiallar">
+  <div class="head rv"><h2>Сизга яқин <em>филиал</em></h2><p>Аниқ манзил ва иш вақтини телефон орқали билиб оласиз.</p></div>
+  <div class="cities">
+    <div class="tile rv"><h3>Тошкент</h3><ul><li>Қурувчи (Сергели)</li><li>Янгиҳаёт</li><li>Яккасарой</li></ul></div>
+    <div class="tile rv"><h3>Термиз</h3><ul><li>Истиқбол</li><li>Улуғбек</li></ul></div>
+    <div class="tile rv"><h3>Фарғона</h3><ul><li>Фарғона филиали</li></ul></div>
   </div>
 </section>
 
-<section class="alt" id="filiallar">
-  <div class="wrap">
-    <h2>Филиалларимиз</h2>
-    <p class="lead">Аниқ манзил ва иш вақтини телефон орқали билиб оласиз.</p>
-    <div class="grid">
-      <div class="card"><h3>Тошкент</h3><ul><li>Қурувчи (Сергели)</li><li>Янгиҳаёт</li><li>Яккасарой</li></ul></div>
-      <div class="card"><h3>Термиз</h3><ul><li>Истиқбол</li><li>Улуғбек</li></ul></div>
-      <div class="card"><h3>Фарғона</h3><ul><li>Фарғона филиали</li></ul></div>
-    </div>
+<section id="savollar" class="faq">
+  <h2 class="rv">Кўп бериладиган <em>саволлар</em></h2>
+  <div class="rv">
+    <details><summary>Қандай ёзиламан?</summary><p><a href="tel:+998781138486">+998 78 113 84 86</a> рақамига қўнғироқ қилинг, яқин филиалга ёзиб қўямиз.</p></details>
+    <details><summary>Ётиб даволанса бўладими?</summary><p>Ҳа, ётоқ ўринларимиз бор. Муддатини шифокор белгилайди. Оғир ва реанимация ҳолатидаги беморлар қабул қилинмайди.</p></details>
+    <details><summary>Қандай тўлайман?</summary><p>Нақд, карта ёки Click орқали.</p></details>
   </div>
 </section>
 
-<section id="savollar">
-  <div class="wrap">
-    <h2>Кўп бериладиган саволлар</h2>
-    <details>
-      <summary>Қандай ёзиламан?</summary>
-      <p><a href="tel:+998781138486">+998 78 113 84 86</a> рақамига қўнғироқ қилинг, яқин филиалга ёзиб қўямиз.</p>
-    </details>
-    <details>
-      <summary>Ётиб даволанса бўладими?</summary>
-      <p>Ҳа, ётоқ ўринларимиз бор. Муддатини шифокор белгилайди. Оғир ва реанимация ҳолатидаги беморлар қабул қилинмайди.</p>
-    </details>
-    <details>
-      <summary>Қандай тўлайман?</summary>
-      <p>Нақд, карта ёки Click орқали.</p>
-    </details>
+<div class="cta rv">
+  <h2>Соғлигингизни бугундан <em>бошланг</em></h2>
+  <a class="phone" href="tel:+998781138486">+998 78 113 84 86</a>
+  <div class="actions">
+    <a class="btn" href="tel:+998781138486">Қўнғироқ қилиш</a>
+    <a class="btn ghost" href="https://www.instagram.com/dr_shermatovv/">Instagram</a>
+    <a class="btn ghost" href="https://www.youtube.com/@dr_shermatovv">YouTube</a>
   </div>
-</section>
-
-<section class="contact">
-  <div class="wrap">
-    <h2>Алоқа</h2>
-    <a class="phone" href="tel:+998781138486">+998 78 113 84 86</a>
-    <a class="btn line" href="https://www.instagram.com/dr_shermatovv/">Instagram</a>
-    <a class="btn line" href="https://www.youtube.com/@dr_shermatovv">YouTube</a>
-  </div>
-</section>
+</div>
 </main>
 
-<footer>
-  <div class="wrap">
+<footer class="wrap">
     <p>Муолажалар шифокор кўригидан кейин тайинланади. Шошилинч ҳолатда 103 рақамига қўнғироқ қилинг.</p>
     <p><b>RBA YouTube Bot</b> — клиниканинг ички хизмати: клиника YouTube каналидаги очиқ изоҳларни ўқийди ва клиника номидан жавоб ёзади. Хизматдан фақат клиниканинг ўз канали учун фойдаланилади.</p>
     <p lang="en">RBA YouTube Bot is an internal service of the dr Shermatov clinic. It reads public comments on the clinic's own YouTube channel and posts replies on behalf of the clinic.</p>
     <p><a href="/privacy-policy.html">Махфийлик сиёсати / Privacy Policy</a></p>
     <p>© dr Shermatov клиникаси</p>
-  </div>
 </footer>
 
-<a class="call" href="tel:+998781138486">📞 Қўнғироқ қилиш</a>
-
+<a class="btn call" href="tel:+998781138486">Қўнғироқ қилиш</a>
+<script>
+if('IntersectionObserver' in window){
+  document.documentElement.classList.add('js');
+  const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:.08});
+  document.querySelectorAll('.rv').forEach(e=>o.observe(e));
+}
+</script>
 </body>
 </html>
